@@ -1729,17 +1729,17 @@
     },
     {
       "date": "2026-12-12",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 20
     }
   ],
   "summary": {
-    "total": 2677,
-    "currentStreak": 12,
+    "total": 2697,
+    "currentStreak": 13,
     "longestStreak": 54,
-    "activeDays": 130,
+    "activeDays": 131,
     "currentStart": "2026-11-30",
-    "currentEnd": "2026-12-11",
+    "currentEnd": "2026-12-12",
     "longestEnd": "2026-11-25"
   }
 }
