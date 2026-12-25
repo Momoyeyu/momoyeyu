@@ -1,6 +1,6 @@
 {
-  "source": "https://github.com/users/Momoyeyu/contributions?from=2026-01-01&to=2026-12-24",
-  "asOf": "2026-12-24",
+  "source": "https://github.com/users/Momoyeyu/contributions?from=2026-01-01&to=2026-12-25",
+  "asOf": "2026-12-25",
   "days": [
     {
       "date": "2026-01-01",
@@ -1791,15 +1791,20 @@
       "date": "2026-12-24",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "level": 0,
+      "count": 0
     }
   ],
   "summary": {
     "total": 3529,
-    "currentStreak": 24,
+    "currentStreak": 0,
     "longestStreak": 54,
     "activeDays": 142,
-    "currentStart": "2026-11-30",
-    "currentEnd": "2026-12-23",
+    "currentStart": null,
+    "currentEnd": null,
     "longestEnd": "2026-11-25"
   }
 }
