@@ -1,6 +1,6 @@
 {
-  "source": "https://github.com/users/Momoyeyu/contributions?from=2026-01-01&to=2026-12-25",
-  "asOf": "2026-12-25",
+  "source": "https://github.com/users/Momoyeyu/contributions?from=2026-01-01&to=2026-12-26",
+  "asOf": "2026-12-26",
   "days": [
     {
       "date": "2026-01-01",
@@ -349,7 +349,7 @@
     },
     {
       "date": "2026-03-11",
-      "level": 2,
+      "level": 1,
       "count": 48
     },
     {
@@ -359,12 +359,12 @@
     },
     {
       "date": "2026-03-13",
-      "level": 2,
+      "level": 1,
       "count": 50
     },
     {
       "date": "2026-03-14",
-      "level": 2,
+      "level": 1,
       "count": 66
     },
     {
@@ -1419,22 +1419,22 @@
     },
     {
       "date": "2026-10-11",
-      "level": 3,
+      "level": 2,
       "count": 125
     },
     {
       "date": "2026-10-12",
-      "level": 3,
+      "level": 2,
       "count": 123
     },
     {
       "date": "2026-10-13",
-      "level": 4,
+      "level": 3,
       "count": 212
     },
     {
       "date": "2026-10-14",
-      "level": 3,
+      "level": 2,
       "count": 93
     },
     {
@@ -1444,7 +1444,7 @@
     },
     {
       "date": "2026-10-16",
-      "level": 2,
+      "level": 1,
       "count": 47
     },
     {
@@ -1579,12 +1579,12 @@
     },
     {
       "date": "2026-11-12",
-      "level": 2,
+      "level": 1,
       "count": 54
     },
     {
       "date": "2026-11-13",
-      "level": 2,
+      "level": 1,
       "count": 49
     },
     {
@@ -1594,12 +1594,12 @@
     },
     {
       "date": "2026-11-15",
-      "level": 2,
+      "level": 1,
       "count": 59
     },
     {
       "date": "2026-11-16",
-      "level": 2,
+      "level": 1,
       "count": 62
     },
     {
@@ -1609,7 +1609,7 @@
     },
     {
       "date": "2026-11-18",
-      "level": 2,
+      "level": 1,
       "count": 67
     },
     {
@@ -1710,101 +1710,106 @@
     {
       "date": "2026-12-08",
       "level": 1,
-      "count": 11
+      "count": 13
     },
     {
       "date": "2026-12-09",
       "level": 1,
-      "count": 26
+      "count": 52
     },
     {
       "date": "2026-12-10",
-      "level": 2,
-      "count": 80
+      "level": 3,
+      "count": 159
     },
     {
       "date": "2026-12-11",
       "level": 4,
-      "count": 137
+      "count": 274
     },
     {
       "date": "2026-12-12",
       "level": 1,
-      "count": 31
+      "count": 40
     },
     {
       "date": "2026-12-13",
       "level": 1,
-      "count": 31
+      "count": 62
     },
     {
       "date": "2026-12-14",
       "level": 2,
-      "count": 48
+      "count": 95
     },
     {
       "date": "2026-12-15",
       "level": 2,
-      "count": 64
+      "count": 119
     },
     {
       "date": "2026-12-16",
       "level": 2,
-      "count": 51
+      "count": 98
     },
     {
       "date": "2026-12-17",
       "level": 2,
-      "count": 75
+      "count": 127
     },
     {
       "date": "2026-12-18",
       "level": 1,
-      "count": 12
+      "count": 24
     },
     {
       "date": "2026-12-19",
       "level": 2,
-      "count": 52
+      "count": 100
     },
     {
       "date": "2026-12-20",
       "level": 3,
-      "count": 106
+      "count": 150
     },
     {
       "date": "2026-12-21",
       "level": 4,
-      "count": 178
+      "count": 296
     },
     {
       "date": "2026-12-22",
-      "level": 2,
-      "count": 76
+      "level": 3,
+      "count": 183
     },
     {
       "date": "2026-12-23",
       "level": 1,
-      "count": 6
+      "count": 45
     },
     {
       "date": "2026-12-24",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 60
     },
     {
       "date": "2026-12-25",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 21
+    },
+    {
+      "date": "2026-12-26",
+      "level": 1,
+      "count": 61
     }
   ],
   "summary": {
-    "total": 3529,
-    "currentStreak": 0,
+    "total": 4524,
+    "currentStreak": 27,
     "longestStreak": 54,
-    "activeDays": 142,
-    "currentStart": null,
-    "currentEnd": null,
+    "activeDays": 145,
+    "currentStart": "2026-11-30",
+    "currentEnd": "2026-12-26",
     "longestEnd": "2026-11-25"
   }
 }
